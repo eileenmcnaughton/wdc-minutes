@@ -1,6 +1,6 @@
 # Catalogue coverage
 
-Built 2026-11-18: 1113 meetings, 3956 documents listed, 394 in the repo, 3562 not yet mirrored (1960 of those have no eScribe link in the listings yet).
+Built 2026-12-09: 1113 meetings, 3956 documents listed, 399 in the repo, 3557 not yet mirrored (1960 of those have no eScribe link in the listings yet).
 
 | Meeting type | Year | Meetings | Docs | In repo | Missing | No link |
 |---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Built 2026-11-18: 1113 meetings, 3956 documents listed, 394 in the repo, 3562 no
 | Council Briefing | 2019 | 21 | 63 | 0 | 63 | 63 |
 | Council Briefing | 2020 | 55 | 239 | 0 | 239 | 239 |
 | Council Briefing | 2021 | 38 | 176 | 0 | 176 | 176 |
-| Council Briefing | 2022 | 27 | 120 | 0 | 120 | 0 |
+| Council Briefing | 2022 | 27 | 120 | 1 | 119 | 0 |
 | Council Briefing | 2023 | 46 | 226 | 9 | 217 | 35 |
 | Council Briefing | 2024 | 40 | 177 | 11 | 166 | 0 |
 | Council Briefing | 2025 | 24 | 91 | 13 | 78 | 0 |
@@ -77,7 +77,7 @@ Built 2026-11-18: 1113 meetings, 3956 documents listed, 394 in the repo, 3562 no
 | Infrastructure Committee | 2022 | 9 | 28 | 7 | 21 | 0 |
 | Infrastructure Committee | 2023 | 11 | 34 | 18 | 16 | 0 |
 | Infrastructure Committee | 2024 | 11 | 34 | 34 | 0 | 0 |
-| Infrastructure Committee | 2025 | 9 | 18 | 15 | 3 | 0 |
+| Infrastructure Committee | 2025 | 9 | 18 | 17 | 1 | 0 |
 | Infrastructure Committee | 2026 | 9 | 22 | 22 | 0 | 0 |
 | Planning and Development Committee | 2017 | 8 | 26 | 0 | 26 | 0 |
 | Planning and Development Committee | 2018 | 11 | 37 | 0 | 37 | 0 |
@@ -119,7 +119,7 @@ Built 2026-11-18: 1113 meetings, 3956 documents listed, 394 in the repo, 3562 no
 | Whangarei DC Extraordinary | 2019 | 3 | 10 | 0 | 10 | 10 |
 | Whangarei DC Extraordinary | 2020 | 6 | 18 | 0 | 18 | 18 |
 | Whangarei DC Extraordinary | 2021 | 5 | 17 | 0 | 17 | 17 |
-| Whangarei DC Extraordinary | 2022 | 6 | 20 | 1 | 19 | 0 |
+| Whangarei DC Extraordinary | 2022 | 6 | 20 | 3 | 17 | 0 |
 | Whangarei DC Extraordinary | 2023 | 3 | 10 | 3 | 7 | 7 |
 | Whangarei DC Extraordinary | 2024 | 3 | 15 | 12 | 3 | 3 |
 | Whangarei DC Extraordinary | 2025 | 5 | 10 | 8 | 2 | 2 |
@@ -137,28 +137,28 @@ Built 2026-11-18: 1113 meetings, 3956 documents listed, 394 in the repo, 3562 no
 
 ## Repo files not linked to a meeting
 
-- Attach Item 4.3 CD Supporting Documents Vol 1.pdf
 - Item 4.3 LTP 2024-34 Vol 1.pdf
-- Attach Item 4.3 CD Supporting Documents Vol 3.pdf
-- Submission Volume Index including late submissions .pdf
-- Council Briefing 23 July 2025 - Resource Management Reform  Central Government Consultation on National Direction (1).pdf
-- Presentation - LTP 2024-34 Project.pdf
 - Presentation - Community Funding Policy - Questions and next steps 2026.pptx
-- Item 4.3 LTP 2024-34 Vol 2.pdf
-- Attach Item 4.3 CD Supporting Documents Vol 2.pdf
 - Presentation - Whangarei District Population Growth Projections 27 May 2023.pdf
-- annual_reports/2017-2018-annual-report.pdf
-- annual_reports/2020-2021-annual-report.pdf
+- Attach Item 4.3 CD Supporting Documents Vol 2.pdf
+- Attach Item 4.3 CD Supporting Documents Vol 1.pdf
+- Presentation - LTP 2024-34 Project.pdf
+- Item 4.3 LTP 2024-34 Vol 2.pdf
+- Attach Item 4.3 CD Supporting Documents Vol 3.pdf
+- Council Briefing 23 July 2025 - Resource Management Reform  Central Government Consultation on National Direction (1).pdf
+- Submission Volume Index including late submissions .pdf
 - annual_reports/2018-2019-annual-report.pdf
-- annual_reports/2023-2024-annual-report.pdf
-- annual_reports/2022-2023-annual-report.pdf
-- annual_reports/2021-2022-annual-report.pdf
 - annual_reports/2019-2020-annual-report.pdf
-- annual_plans/long-term-plan-2024-2034-vol-2.pdf
-- annual_plans/long-term-plan-2021-2031-vol-2.pdf
-- annual_plans/long-term-plan-2024-2034-vol-1.pdf
+- annual_reports/2023-2024-annual-report.pdf
+- annual_reports/2020-2021-annual-report.pdf
+- annual_reports/2017-2018-annual-report.pdf
+- annual_reports/2021-2022-annual-report.pdf
+- annual_reports/2022-2023-annual-report.pdf
 - annual_plans/2022-2023-annual-plan.pdf
-- annual_plans/2025-2026-annual-plan.pdf
-- annual_plans/2023-2024-annual-plan.pdf
 - annual_plans/long-term-plan-2018-2028.pdf
+- annual_plans/2025-2026-annual-plan.pdf
+- annual_plans/long-term-plan-2024-2034-vol-2.pdf
 - annual_plans/long-term-plan-2021-2031-vol-1.pdf
+- annual_plans/long-term-plan-2024-2034-vol-1.pdf
+- annual_plans/2023-2024-annual-plan.pdf
+- annual_plans/long-term-plan-2021-2031-vol-2.pdf
