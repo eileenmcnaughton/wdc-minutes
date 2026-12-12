@@ -1,6 +1,6 @@
 # Catalogue coverage
 
-Built 2026-12-11: 1113 meetings, 3956 documents listed, 399 in the repo, 3557 not yet mirrored (1960 of those have no eScribe link in the listings yet).
+Built 2026-12-12: 1113 meetings, 3956 documents listed, 399 in the repo, 3557 not yet mirrored (1960 of those have no eScribe link in the listings yet).
 
 | Meeting type | Year | Meetings | Docs | In repo | Missing | No link |
 |---|---|---|---|---|---|---|
